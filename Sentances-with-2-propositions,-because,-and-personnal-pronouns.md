@@ -2,7 +2,7 @@
 
     Anh thích đi bơi bởi vì ngoài trời thì nóng qúa
 
-    Ngoài trời thì nóng qúa, anh thích ( muốn) đi bơi
+    Ngoài trời thì nóng quá, anh thích ( muốn) đi bơi
 
 ## Vocabulary
 
