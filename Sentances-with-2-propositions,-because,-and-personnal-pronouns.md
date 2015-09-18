@@ -1,7 +1,6 @@
 # I'd like to swim because it's so hot outside
 
-    Anh thích đi bơi bởi vì ngoài trời thì nóng qua
-
+    Anh thích đi bơi bởi vì ngoài trời thì nóng qua'
     Ngoài trời thì nóng quá, anh thích ( muốn) đi bơi
 
 ## Vocabulary
