@@ -22,7 +22,7 @@
 
     Anh chưa ăn gì, anh     đói bụng
 
-    Anh chưa ăn gì, anh     đói bụng qúa
+    Anh chưa ăn gì, anh     đói bụng quá
 
 đói bụng = empty stomach
 khát nước = thirsty
