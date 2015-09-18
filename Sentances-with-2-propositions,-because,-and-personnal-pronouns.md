@@ -46,9 +46,9 @@ Vì sao em khóc? = why do you cry?
 
 Chúng ta bị trễ = we are late
 
-# Pronoms possessifs
+# Possessive pronouns
 
-của + pronom = pronom possessif 
+của + pronoun = possessive pronoun
 
 của em = de em
 
