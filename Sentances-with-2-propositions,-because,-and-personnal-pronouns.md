@@ -48,13 +48,13 @@ Của em = de em = your
 
 # Various stuff
 
-Mẹ anh = mẹ của anh = la maman de moi (anh)/ ta mère = youdr mother
+Mẹ anh = mẹ của anh = la maman de moi (anh)/ ta mère = your mother
 
-sẽ = be going to/ wil/ shall
+Sẽ = be going to/ wil/ shall
 
 Người tình = người yêu = lover
 
-người = human
+Nhân loại/ con người = human
 
 Em/ anh là của anh/em  = you are mine
 
