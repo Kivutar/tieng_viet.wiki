@@ -22,3 +22,14 @@
  * đang = -ing
  * làm = to do
  * đang làm = doing
+
+## What is your favorite color?
+
+    Màu yêu thích của em là màu gì ?
+    Màu yêu thích cùa em là     gì ?
+
+ * màu = color
+ * yêu thích = favorite
+ * của em = of em
+ * là = to be
+ * 
