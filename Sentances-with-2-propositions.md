@@ -35,13 +35,3 @@
  * Chúng ta bị trễ = we are late
  * Con chó của bạn = your dog
 
-# Various stuff
-
-Sẽ = be going to / will / shall
-
-Người tình = người yêu = lover
-
-Nhân loại / con người = human
-
-Em/anh là của anh/em  = you are mine
-
