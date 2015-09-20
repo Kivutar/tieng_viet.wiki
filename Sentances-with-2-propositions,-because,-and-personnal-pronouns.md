@@ -28,7 +28,9 @@
  * Khát nước = thirsty
 
 Vì sao anh đói ? = why are you hungry?
+
 Tại sao anh đói ? = why are you hungry?
+
 Sao anh đói ? = why are you hungry?
 
  * Vì sao = why
