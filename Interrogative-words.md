@@ -32,4 +32,3 @@
  * yêu thích = favorite
  * của em = of em
  * là = to be
- * 
