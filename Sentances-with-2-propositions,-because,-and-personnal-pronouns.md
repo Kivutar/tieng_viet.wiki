@@ -29,9 +29,9 @@
  * Tại sao = why
  * Sao = why
 
-   Sao anh không đi ăn ngoài ? = why don't you eat outside
+    Sao anh không đi ăn ngoài ? = why don't you eat outside
 
-   Vì sao em/anh/bạn khóc? = why do you cry?
+    Vì sao em/anh/bạn khóc? = why do you cry?
 
 # We are late because of your dog 
 
