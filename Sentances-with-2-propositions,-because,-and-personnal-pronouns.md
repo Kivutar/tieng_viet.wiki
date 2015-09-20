@@ -7,8 +7,8 @@
 
  * Bơi = to swim
  * Muốn = to want
- * Ngoài trời/ bên ngoài = outside/ outdoor
- * Bởi vì/ vì = because
+ * Ngoài trời / bên ngoài = outside / outdoor
+ * Bởi vì / vì = because
  * Thích = to like
 
 # I'm hungry because I didn't eat yet
@@ -16,7 +16,7 @@
     Anh thì đói bụng bởi vì anh chưa ăn gì
     Anh thì đói bụng vì anh chưa ăn gì
     Anh thì đói bụng do anh chưa ăn gì
-    Anh đói bụng vì/ bởi vì/ do anh chưa ăn gì
+    Anh đói bụng vì / bởi vì / do anh chưa ăn gì
 
  * Đói bụng = hungry (empty stomach)
  * Khát nước = thirsty
@@ -29,9 +29,8 @@ Sao anh đói ? = why are you hungry?
  * Tại sao = why
  * Sao = why
 
-
-    Sao anh không đi ăn ngoài ? = why don't you eat outside?
-    Vì sao em/anh/bạn khóc ? = why do you cry?
+Sao anh không đi ăn ngoài ? = why don't you eat outside?
+Vì sao em/anh/bạn khóc ? = why do you cry?
 
 # We are late because of your dog 
 
