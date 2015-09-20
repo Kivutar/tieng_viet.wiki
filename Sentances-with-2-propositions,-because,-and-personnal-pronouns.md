@@ -21,11 +21,9 @@
  * Đói bụng = hungry (empty stomach)
  * Khát nước = thirsty
 
-
-    Vì sao/ tại sao anh đói ? = why are you hungry ?
-    Tại sao anh đói ? = why are you hungry ?
-    Sao anh đói ? = why are you hungry ?
-
+Vì sao/ tại sao anh đói ? = why are you hungry?
+Tại sao anh đói ? = why are you hungry?
+Sao anh đói ? = why are you hungry?
 
  * Vì sao = why
  * Tại sao = why
