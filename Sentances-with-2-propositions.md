@@ -16,13 +16,14 @@
  * Ngoài trời / bên ngoài = outside / outdoor
  * Bởi vì / vì = because
 
-
 # I'm hungry because I didn't eat yet
 
     Anh thì đói bụng bởi vì anh chưa ăn gì
     Anh thì đói bụng     vì anh chưa ăn gì
     Anh thì đói bụng     do anh chưa ăn gì
     Anh     đói bụng     vì anh chưa ăn gì
+
+## Vocabulary
 
  * Đói bụng = empty stomach = hungry
  * Khát nước = thirsty
@@ -32,6 +33,7 @@
     Chúng ta bị trễ vì con chó của bạn
     Tại con chó của bạn mà chúng ta bị trễ
 
+## Vocabulary
+
  * Chúng ta bị trễ = we are late
  * Con chó của bạn = your dog
-
