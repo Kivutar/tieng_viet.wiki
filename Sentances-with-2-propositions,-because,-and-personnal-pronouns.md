@@ -1,6 +1,6 @@
 # I'd like to swim because it's so hot outside
 
-    Anh thích đi bơi bởi vì (vì) ngoài trời(bên ngoài) thì nóng qúa
+    Anh thích đi bơi bởi vì (vì) ngoài trời(bên ngoài) thì nóng quá
     Ngoài trời (bên ngoài) thì nóng quá, anh thích (muốn) đi bơi
 
 ## Vocabulary
@@ -19,7 +19,7 @@
     Anh đói bụng vì/ bởi vì/ do anh chưa ăn gì
 
  * Đói bụng = hungry (empty stomach)
- * Khát nước = thirsty 
+ * Khát nước = thirsty
 
     Vì sao/ tại sao anh đói ? = why are you hungry ?
     Tại sao anh đói ? = why are you hungry ?
