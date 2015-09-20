@@ -6,9 +6,10 @@
 
 ## Vocabulary
 
- * Vì sao = why
- * Tại sao = why
- * Sao = why
+ * Why =
+   * Vì sao
+   * Tại sao
+   * Sao
  * Đói bụng = empty stomach = hungry
  * Khát nước = thirsty
 
