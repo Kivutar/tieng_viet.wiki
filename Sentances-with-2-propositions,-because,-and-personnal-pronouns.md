@@ -14,9 +14,9 @@
 # I'm hungry because I didn't eat yet
 
     Anh thì đói bụng bởi vì anh chưa ăn gì
-    Anh thì đói bụng vì anh chưa ăn gì
-    Anh thì đói bụng do anh chưa ăn gì
-    Anh đói bụng vì / bởi vì / do anh chưa ăn gì
+    Anh thì đói bụng     vì anh chưa ăn gì
+    Anh thì đói bụng     do anh chưa ăn gì
+    Anh     đói bụng     vì anh chưa ăn gì
 
  * Đói bụng = hungry (empty stomach)
  * Khát nước = thirsty
