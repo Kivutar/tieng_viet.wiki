@@ -15,8 +15,8 @@
 
     Em đang làm gì đó
     Em đang làm gì vậy ?
-    Em làm gì đó ?
-    Em làm gì vậy ?
+    Em      làm gì đó ?
+    Em      làm gì vậy ?
 
  * đang = -ing
  * làm = to do
