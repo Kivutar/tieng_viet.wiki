@@ -3,6 +3,7 @@
     Anh thích đi bơi bởi vì ngoài trời thì nóng quá
     Anh thích đi bơi     vì ngoài trời thì nóng quá
     Anh thích đi bơi     vì  bên ngoài thì nóng quá
+
     Ngoài trời thì nóng quá, anh thích đi bơi
     Ngoài trời thì nóng quá, anh muốn  đi bơi
 
