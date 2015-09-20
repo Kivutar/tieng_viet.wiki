@@ -1,0 +1,1 @@
+Nhanh lắm = Very fast
