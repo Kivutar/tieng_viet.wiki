@@ -6,6 +6,7 @@
 
     Tên anh là gì
 
+ * Tên = name
  * What =
    * gì
    * gì đó
