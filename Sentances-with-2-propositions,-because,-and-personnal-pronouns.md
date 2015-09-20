@@ -5,11 +5,13 @@
 
 ## Vocabulary
 
+ * Thích = to like
+ * Đi = to go
  * Bơi = to swim
  * Muốn = to want
  * Ngoài trời / bên ngoài = outside / outdoor
  * Bởi vì / vì = because
- * Thích = to like
+
 
 # I'm hungry because I didn't eat yet
 
