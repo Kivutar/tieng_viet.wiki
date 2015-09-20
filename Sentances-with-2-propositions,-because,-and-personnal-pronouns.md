@@ -24,10 +24,10 @@
     Anh thì đói bụng     do anh chưa ăn gì
     Anh     đói bụng     vì anh chưa ăn gì
 
- * Đói bụng = hungry (empty stomach)
+ * Đói bụng = empty stomach = hungry
  * Khát nước = thirsty
 
-Vì sao/ tại sao anh đói ? = why are you hungry?
+Vì sao anh đói ? = why are you hungry?
 Tại sao anh đói ? = why are you hungry?
 Sao anh đói ? = why are you hungry?
 
