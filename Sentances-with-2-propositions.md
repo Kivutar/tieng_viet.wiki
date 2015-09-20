@@ -29,18 +29,11 @@
 
 # We are late because of your dog 
 
-    Chúng ta bị trễ __vì__ con chó của bạn
-    __Tại__ con chó của bạn __mà__ chúng ta bị trễ
+    Chúng ta bị trễ vì con chó của bạn
+    Tại con chó của bạn mà chúng ta bị trễ
 
  * Chúng ta bị trễ = we are late
- * con chó của bạn = your dog
-
-# Possessive pronouns
-
-Của + pronoun = possessive pronoun
-
-Của em = of em
-Mẹ anh = mẹ của anh = la maman de moi (anh)/ ta mère = your mother
+ * Con chó của bạn = your dog
 
 # Various stuff
 
