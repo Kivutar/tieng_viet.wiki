@@ -13,7 +13,21 @@
  * Đói bụng = empty stomach = hungry
  * Khát nước = thirsty
 
-## Other examples
+# Why don't you eat outside?
 
-    Sao anh không đi ăn ngoài ? = why don't you eat outside?
-    Vì sao em khóc ? = why do you cry?
+    Sao anh không đi ăn ngoài ?
+
+## Vocabulary
+
+ * Không = no
+ * Đi = to go
+ * ăn = to eat
+ * Ngoài = outside
+
+# Why do you cry?
+
+    Vì sao em khóc ?
+
+## Vocabulary
+
+ * khóc = to cry
