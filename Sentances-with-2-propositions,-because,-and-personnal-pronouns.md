@@ -5,11 +5,11 @@
 
 ## Vocabulary
 
- * Bơi = swim
- * Muốn = want to, wanna
+ * Bơi = to swim
+ * Muốn = to want
  * Ngoài trời/ bên ngoài = outside/ outdoor
  * Bởi vì/ vì = because
- * Thích = like 
+ * Thích = to like
 
 # I'm hungry because I didn't eat yet
 
@@ -18,8 +18,8 @@
     Anh thì đói bụng do anh chưa ăn gì
     Anh đói bụng vì/ bởi vì/ do anh chưa ăn gì
 
-    Đói bụng = hungry (empty stomach)
-    Khát nước = thirsty 
+ * Đói bụng = hungry (empty stomach)
+ * Khát nước = thirsty 
 
     Vì sao/ tại sao anh đói ? = why are you hungry ?
     Tại sao anh đói ? = why are you hungry ?
@@ -29,33 +29,31 @@
  * Tại sao = why
  * Sao = why
 
-    Sao anh không đi ăn ngoài ? = why don't you eat outside
-
-    Vì sao em/anh/bạn khóc? = why do you cry?
+    Sao anh không đi ăn ngoài ? = why don't you eat outside?
+    Vì sao em/anh/bạn khóc ? = why do you cry?
 
 # We are late because of your dog 
 
-    Chúng ta bị trễ vì con chó của bạn
+    Chúng ta bị trễ __vì__ con chó của bạn
+    __Tại__ con chó của bạn __mà__ chúng ta bị trễ
 
-    Tại con chó của bạn mà chúng ta bị trễ
-
-Chúng ta bị trễ = we are late
+ * Chúng ta bị trễ = we are late
+ * con chó của bạn = your dog
 
 # Possessive pronouns
 
 Của + pronoun = possessive pronoun
 
-Của em = de em = your
+Của em = of em
+Mẹ anh = mẹ của anh = la maman de moi (anh)/ ta mère = your mother
 
 # Various stuff
 
-Mẹ anh = mẹ của anh = la maman de moi (anh)/ ta mère = your mother
-
-Sẽ = be going to/ wil/ shall
+Sẽ = be going to / will / shall
 
 Người tình = người yêu = lover
 
-Nhân loại/ con người = human
+Nhân loại / con người = human
 
-Em/ anh là của anh/em  = you are mine
+Em/anh là của anh/em  = you are mine
 
