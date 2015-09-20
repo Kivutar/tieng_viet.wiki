@@ -1,7 +1,10 @@
 # I'd like to swim because it's so hot outside
 
-    Anh thích đi bơi bởi vì (vì) ngoài trời(bên ngoài) thì nóng quá
-    Ngoài trời (bên ngoài) thì nóng quá, anh thích (muốn) đi bơi
+    Anh thích đi bơi bởi vì ngoài trời thì nóng quá
+    Anh thích đi bơi     vì ngoài trời thì nóng quá
+    Anh thích đi bơi     vì  bên ngoài thì nóng quá
+    Ngoài trời thì nóng quá, anh thích (muốn) đi bơi
+    Ngoài trời thì nóng quá, anh muốn         đi bơi
 
 ## Vocabulary
 
