@@ -15,7 +15,7 @@
 
     Sao anh không đi ăn ngoài ?
 
- * Không = no
+ * Không = no/ not 
  * Đi = to go
  * ăn = to eat
  * Ngoài = outside
