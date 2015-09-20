@@ -4,8 +4,6 @@
     Tại sao anh đói ?
     Sao anh đói ?
 
-### Vocabulary
-
  * Why =
    * Vì sao
    * Tại sao
@@ -17,8 +15,6 @@
 
     Sao anh không đi ăn ngoài ?
 
-### Vocabulary
-
  * Không = no
  * Đi = to go
  * ăn = to eat
@@ -27,7 +23,5 @@
 # Why do you cry?
 
     Vì sao em khóc ?
-
-### Vocabulary
 
  * khóc = to cry
