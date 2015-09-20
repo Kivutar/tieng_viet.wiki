@@ -27,17 +27,6 @@
  * Đói bụng = empty stomach = hungry
  * Khát nước = thirsty
 
-Vì sao anh đói ? = why are you hungry?  
-Tại sao anh đói ? = why are you hungry?  
-Sao anh đói ? = why are you hungry?  
-
- * Vì sao = why
- * Tại sao = why
- * Sao = why
-
-Sao anh không đi ăn ngoài ? = why don't you eat outside?
-Vì sao em/anh/bạn khóc ? = why do you cry?
-
 # We are late because of your dog 
 
     Chúng ta bị trễ __vì__ con chó của bạn
