@@ -18,4 +18,7 @@ II. The dishes
 4. Bánh cuốn
 5. Bún thịt nướng
 6. Mỳ Quãng
-7. 
+7. Cơm tấm, cơm tấm sườn bì chả, cơm tấm sườn chả, cơm tấm sườn ốp la
+8. Bò kho
+9. Gỏi Gà
+10. Gỏi Vịt
