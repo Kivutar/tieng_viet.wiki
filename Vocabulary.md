@@ -16,4 +16,7 @@ Con / con cái = the children = l'enfants (ex: Đây là các con của chú
 
 
 
-Con gái = daughter = la 
+Con gái = the daughter = la fille (ex: Chúng tôi có một đứa con gái = We have a daughter = Nous avons une fille)
+
+Con trai = the son = le garçon (ex: bạn là con trai của bác ấy à ? = Are you the son of him ? = Tu es son garçon ?)
+
